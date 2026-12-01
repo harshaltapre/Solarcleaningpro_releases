@@ -2,7 +2,7 @@
   "versionCode": 5,
   "versionName": "1.1.0",
   "buildNumber": "5",
-  "releaseDate": "2026-11-28",
+  "releaseDate": "2026-12-01",
   "mandatory": false,
   "title": "SolarCleaningPro v1.1.0",
   "releaseNotes": [
@@ -11,5 +11,5 @@
     "PZEM Energy Monitoring & Hardware RTC Sync"
   ],
   "downloadUrl": "https://github.com/harshaltapre/Solarcleaningpro_releases/releases/download/v1.1.0-b5/SolarCleaningPro-v1.1.0.apk",
-  "sha256": "150219a49e8e2ee987745f293265d1dd5a97f86b7814d4c7c23836281c4c4655"
+  "sha256": "46bfb82a77cb72e9eadf73cb7c5a46d558c4c794aa0a40271fefc413155bb30a"
 }
